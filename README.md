@@ -42,6 +42,8 @@ Python
 
 [Vuild with Python](https://scimigo.com/en/learn/build-with-python/01-draw-with-python)
 
+[Plain English to Python](https://github.com/obsvra/witness)
+
 
 [Python job scheduling](https://schedule.readthedocs.io/en/stable/index.html) - [sched library](https://docs.python.org/3/library/sched.html)
 
