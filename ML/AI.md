@@ -175,6 +175,8 @@
 + Runway, Kling, Viegie	AI video generation
 + Krea	AI creative canvas to make and enhance images and video
 + Photoroom	AI image editor, great for product photos and visuals
++ [Truss](https://github.com/finiteloop/truss) - a programming language optimized for agent-written software.
++ [zmb-audit](https://github.com/ADevBelgie/zmb-audit) - A zero-dependency, standard-library-only static AST auditor that catches the exact failure modes AI coding agents introduce while passing unit tests.
 
 ###### Learn or grow
 + Eosebud	Interactive journal that uses AI to surface insights
