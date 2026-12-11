@@ -103,6 +103,7 @@ Python
 
 [symbolic python interpreter](https://chalk.ai/blog/symbolic-python-interpreter)
 [Python interpreter in 1024 bytes](https://austinhenley.com/blog/python1024.html)
+[Circuitpython](https://circuitpython.org/) - for microcontrollers
 
 [How virtual environments work](https://snarky.ca/how-virtual-environments-work/)
 [identify unused dependences to avoid bloated envs](https://github.com/fredrikaverpil/creosote)
