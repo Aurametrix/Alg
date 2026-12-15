@@ -937,6 +937,7 @@ with [AlphaTensor](https://github.com/deepmind/alphatensor)
 
 + [Whoogle](https://github.com/benbusby/whoogle-search) - google search without ads
 + [small brain](https://ranpara.net/posts/perceptron-explained-from-scratch/)
++ [Keytremor](https://github.com/ds-kimi/keytremor) - Your MacBook can feel what you type
 
 + [Pytorch Search Engine](https://you.com/niche/pytorch?q=initialize+weights&fromSearchBar=true)
 + [Pytorch 2.0](https://pytorch.org/blog/pytorch-2.0-release/)
