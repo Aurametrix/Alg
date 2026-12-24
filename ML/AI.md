@@ -22,6 +22,7 @@
 * [OpenAI agents](https://openai.github.io/openai-agents-python/)
 * [Agent Skills](https://addyosmani.com/blog/agent-skills/)
 * [Agent instructions](https://github.com/jpease/raven)
+* [Agent sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes)
 * [Opencode](https://opencode.ai/) - The open source AI coding agent
 * [Building Coding Agents](https://twotimespi.dev/)
 * [Agent Memory strategy](https://machinelearningmastery.com/choosing-the-right-ai-agent-memory-strategy-a-decision-tree-approach/)
