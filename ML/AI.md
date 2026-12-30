@@ -1,5 +1,6 @@
 ###
 * [smolGPT](https://github.com/Om-Alve/smolGPT) - minimal PyTorch implementation for training your own small LLM from scratch
+* [Marlin](https://github.com/simeronAI/marlin) - PyTorch library, open-weight model beating Mistral and Gemma
 * [Agents API](https://developers.openai.com/api/docs/guides/agents-api/overview)
 * [How far can an agent get with your product?](https://www.ax-check.com/)
 * [BioGPT](https://github.com/microsoft/BioGPT) - the implementation of [2022 article](https://academic.oup.com/bib/article/23/6/bbac409/6713511?guestAccessKey=a66d9b5d-4f83-4017-bb52-405815c907b9&login=false)
