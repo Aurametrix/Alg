@@ -17,3 +17,7 @@
 * https://github.com/huggingface/speech-to-speech
 * https://github.com/neuml/txtai
 * https://github.com/neuml/txtai/issues/804
+
+
+### Raspberry Pi
+[Audio over Wifi](https://github.com/abtaudio/nimRumPkg)
